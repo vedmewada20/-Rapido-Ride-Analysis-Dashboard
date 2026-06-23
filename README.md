@@ -170,22 +170,6 @@ This project can help identify:
 
 [rapido_set.html](https://github.com/user-attachments/files/29235480/rapido_set.html)
 
-### **dashboard_overview.png**
-
-Main dashboard screenshot showing total bookings, revenue, cancellations, and overall ride analysis.
-
-### **month_filter_view.png**
-
-Dashboard screenshot showing month-wise filtered ride analysis.
-
-### **payment_filter_view.png**
-
-Dashboard screenshot focused on payment-method-based revenue analysis.
-
-### **city_fare_view.png**
-
-Dashboard screenshot showing drop-off city wise fare analysis.
-
 ---
 
 ## 📁 Project Structure
