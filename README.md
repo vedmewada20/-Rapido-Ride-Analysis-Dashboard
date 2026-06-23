@@ -166,8 +166,6 @@ This project can help identify:
 ### **rapido_clean_final.csv**
 [rapido_clean_final.xlsx](https://github.com/user-attachments/files/29235373/rapido_clean_final.xlsx)
 
-### **Rapido_deshbord.pbix**
-
 ### **rapido_ride_analysis.ipynb**
 
 [rapido_set.html](https://github.com/user-attachments/files/29235480/rapido_set.html)
